@@ -1,0 +1,20 @@
+# python
+__pycache__/
+*.pyc
+
+# streamlit
+.streamlit/
+
+# recordings (녹음파일 저장)
+recordings/*.wav
+recordings/*.mp3
+recordings/*.m4a
+recordings/*.mp4
+recordings/*.json
+
+# mac
+.DS_Store
+
+# venv
+venv/
+.env
